@@ -16,4 +16,4 @@ To facilitate learning and encourage code contributions, the technical material 
 
 [**Architecture & Development**](https://github.com/Molonverona/BHAM/wiki/Architecture-&-Development): The structural map for those looking to explore the source code or contribute to the project. This section analyzes the FastAPI backend, the WebSockets communication system, and the integration of low-level libraries for industrial protocols.
 
-Devlog: A track record of engineering decisions, performance optimizations, and the future roadmap of the software.
+[**Devlog**](https://github.com/Molonverona/BHAM/wiki/Development-Log): A track record of engineering decisions, performance optimizations, and the future roadmap of the software.
