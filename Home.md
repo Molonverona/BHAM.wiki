@@ -10,7 +10,7 @@ This software is distributed freely as open-source with the goal of drastically 
 
 To facilitate learning and encourage code contributions, the technical material is divided into thematic sections accessible from the sidebar menu:
 
-[text](Installation & Startup): Instructions on how to get the standalone executables via WinGet on Windows or through the quick install script on Linux, including commands to start the daemon and access the web UI.
+[**Installation & Startup**](https://github.com/Molonverona/BHAM/wiki/Installation-&-Startup): Instructions on how to get the standalone executables via WinGet on Windows or through the quick install script on Linux, including commands to start the daemon and access the web UI.
 
 User Manual: A comprehensive guide to using the diagnostic interface. This covers passive ARP sniffing settings, serial timeout management, and the logic behind physical register translation using JSON dictionaries.
 
